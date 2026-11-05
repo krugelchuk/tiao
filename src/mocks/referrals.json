@@ -1,0 +1,66 @@
+[
+  {
+    "id": "r0",
+    "name": "Алина К.",
+    "date": "2026-10-10",
+    "status": "registered",
+    "bonus": 0,
+    "role": "client"
+  },
+  {
+    "id": "r1",
+    "name": "Арман Т.",
+    "date": "2026-10-11",
+    "status": "booked",
+    "bonus": 500,
+    "role": "client"
+  },
+  {
+    "id": "r2",
+    "name": "Дана М.",
+    "date": "2026-10-12",
+    "status": "booked",
+    "bonus": 500,
+    "role": "client"
+  },
+  {
+    "id": "r3",
+    "name": "Алексей В.",
+    "date": "2026-10-13",
+    "status": "registered",
+    "bonus": 0,
+    "role": "client"
+  },
+  {
+    "id": "r4",
+    "name": "Алина К.",
+    "date": "2026-10-14",
+    "status": "booked",
+    "bonus": 500,
+    "role": "business"
+  },
+  {
+    "id": "r5",
+    "name": "Арман Т.",
+    "date": "2026-10-15",
+    "status": "booked",
+    "bonus": 500,
+    "role": "business"
+  },
+  {
+    "id": "r6",
+    "name": "Дана М.",
+    "date": "2026-10-16",
+    "status": "registered",
+    "bonus": 0,
+    "role": "business"
+  },
+  {
+    "id": "r7",
+    "name": "Алексей В.",
+    "date": "2026-10-17",
+    "status": "booked",
+    "bonus": 500,
+    "role": "business"
+  }
+]

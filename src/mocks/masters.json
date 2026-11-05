@@ -1,0 +1,212 @@
+[
+  {
+    "id": "m1",
+    "businessId": "b1",
+    "name": "Александр",
+    "specialty": "Мастер",
+    "avatar": ""
+  },
+  {
+    "id": "m2",
+    "businessId": "b1",
+    "name": "Алина",
+    "specialty": "Топ-мастер",
+    "avatar": ""
+  },
+  {
+    "id": "m3",
+    "businessId": "b2",
+    "name": "Александр",
+    "specialty": "Мастер",
+    "avatar": ""
+  },
+  {
+    "id": "m4",
+    "businessId": "b2",
+    "name": "Алина",
+    "specialty": "Топ-мастер",
+    "avatar": ""
+  },
+  {
+    "id": "m5",
+    "businessId": "b3",
+    "name": "Александр",
+    "specialty": "Мастер",
+    "avatar": ""
+  },
+  {
+    "id": "m6",
+    "businessId": "b3",
+    "name": "Алина",
+    "specialty": "Топ-мастер",
+    "avatar": ""
+  },
+  {
+    "id": "m7",
+    "businessId": "b4",
+    "name": "Александр",
+    "specialty": "Мастер",
+    "avatar": ""
+  },
+  {
+    "id": "m8",
+    "businessId": "b4",
+    "name": "Алина",
+    "specialty": "Топ-мастер",
+    "avatar": ""
+  },
+  {
+    "id": "m9",
+    "businessId": "b5",
+    "name": "Александр",
+    "specialty": "Мастер",
+    "avatar": ""
+  },
+  {
+    "id": "m10",
+    "businessId": "b5",
+    "name": "Алина",
+    "specialty": "Топ-мастер",
+    "avatar": ""
+  },
+  {
+    "id": "m11",
+    "businessId": "b6",
+    "name": "Александр",
+    "specialty": "Мастер",
+    "avatar": ""
+  },
+  {
+    "id": "m12",
+    "businessId": "b6",
+    "name": "Алина",
+    "specialty": "Топ-мастер",
+    "avatar": ""
+  },
+  {
+    "id": "m13",
+    "businessId": "b7",
+    "name": "Александр",
+    "specialty": "Мастер",
+    "avatar": ""
+  },
+  {
+    "id": "m14",
+    "businessId": "b7",
+    "name": "Алина",
+    "specialty": "Топ-мастер",
+    "avatar": ""
+  },
+  {
+    "id": "m15",
+    "businessId": "b8",
+    "name": "Александр",
+    "specialty": "Мастер",
+    "avatar": ""
+  },
+  {
+    "id": "m16",
+    "businessId": "b8",
+    "name": "Алина",
+    "specialty": "Топ-мастер",
+    "avatar": ""
+  },
+  {
+    "id": "m17",
+    "businessId": "b9",
+    "name": "Александр",
+    "specialty": "Мастер",
+    "avatar": ""
+  },
+  {
+    "id": "m18",
+    "businessId": "b9",
+    "name": "Алина",
+    "specialty": "Топ-мастер",
+    "avatar": ""
+  },
+  {
+    "id": "m19",
+    "businessId": "b10",
+    "name": "Александр",
+    "specialty": "Мастер",
+    "avatar": ""
+  },
+  {
+    "id": "m20",
+    "businessId": "b10",
+    "name": "Алина",
+    "specialty": "Топ-мастер",
+    "avatar": ""
+  },
+  {
+    "id": "m21",
+    "businessId": "b11",
+    "name": "Александр",
+    "specialty": "Мастер",
+    "avatar": ""
+  },
+  {
+    "id": "m22",
+    "businessId": "b11",
+    "name": "Алина",
+    "specialty": "Топ-мастер",
+    "avatar": ""
+  },
+  {
+    "id": "m23",
+    "businessId": "b12",
+    "name": "Александр",
+    "specialty": "Мастер",
+    "avatar": ""
+  },
+  {
+    "id": "m24",
+    "businessId": "b12",
+    "name": "Алина",
+    "specialty": "Топ-мастер",
+    "avatar": ""
+  },
+  {
+    "id": "m25",
+    "businessId": "b13",
+    "name": "Александр",
+    "specialty": "Мастер",
+    "avatar": ""
+  },
+  {
+    "id": "m26",
+    "businessId": "b13",
+    "name": "Алина",
+    "specialty": "Топ-мастер",
+    "avatar": ""
+  },
+  {
+    "id": "m27",
+    "businessId": "b14",
+    "name": "Александр",
+    "specialty": "Мастер",
+    "avatar": ""
+  },
+  {
+    "id": "m28",
+    "businessId": "b14",
+    "name": "Алина",
+    "specialty": "Топ-мастер",
+    "avatar": ""
+  },
+  {
+    "id": "m29",
+    "businessId": "b15",
+    "name": "Александр",
+    "specialty": "Мастер",
+    "avatar": ""
+  },
+  {
+    "id": "m30",
+    "businessId": "b15",
+    "name": "Алина",
+    "specialty": "Топ-мастер",
+    "avatar": ""
+  }
+]
