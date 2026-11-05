@@ -13,7 +13,8 @@
     "server": "node --env-file-if-exists=.env server/index.mjs --demo",
     "import:osm": "node scripts/import-osm.mjs",
     "check": "tsc -b",
-    "check:gemini": "node --env-file-if-exists=.env scripts/check-gemini.mjs"
+    "check:gemini": "node --env-file-if-exists=.env scripts/check-gemini.mjs",
+    "test:proxy": "node --test server/proxy.test.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.9.2",
