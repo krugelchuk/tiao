@@ -23,6 +23,10 @@ export function SearchPage() {
   );
   const query = params.get("q") || "",
     category = params.get("category") || "",
+<<<<<<< HEAD
+    district = params.get("district") || "",
+=======
+>>>>>>> origin/main
     map = params.get("view") === "map";
   const change = (key: string, value: string) =>
     setParams((p) => {
@@ -43,6 +47,10 @@ export function SearchPage() {
             category === "Все категории" ||
             category === "Все услуги" ||
             b.category === category) &&
+<<<<<<< HEAD
+          (!district || b.district === district) &&
+=======
+>>>>>>> origin/main
           (source === "all" ||
             (source === "real" && b.source === "osm") ||
             (source === "connected" && b.bookable) ||
@@ -50,7 +58,11 @@ export function SearchPage() {
           (!budget || services.some((s) => s.price <= Number(budget)))
         );
       }) || [],
+<<<<<<< HEAD
+    [resource.data, query, category, district, source, budget],
+=======
     [resource.data, query, category, source, budget],
+>>>>>>> origin/main
   );
   const onSelect = useCallback((id: string) => setSelected(id), []);
   return (
@@ -97,6 +109,25 @@ export function SearchPage() {
           ))}
         </select>
         <select
+<<<<<<< HEAD
+          aria-label="Район"
+          value={district}
+          onChange={(e) => change("district", e.target.value)}
+        >
+          <option value="">Все районы</option>
+          {[
+            "Есильский",
+            "Нура",
+            "Алматинский",
+            "Сарыаркинский",
+            "Байконурский",
+          ].map((d) => (
+            <option key={d}>{d}</option>
+          ))}
+        </select>
+        <select
+=======
+>>>>>>> origin/main
           aria-label="Источник каталога"
           value={source}
           onChange={(e) => setSource(e.target.value)}

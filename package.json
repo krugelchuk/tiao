@@ -7,6 +7,16 @@
     "dev": "node scripts/dev.mjs",
     "build": "tsc -b && vite build",
     "preview": "vite preview --host 127.0.0.1",
+<<<<<<< HEAD
+    "test": "python -m pytest server/tests -q",
+    "start": "python -m server --demo",
+    "start:clean": "python -m server",
+    "server": "python -m server --demo",
+    "import:osm": "python -m server.import_osm",
+    "import:2gis": "python -m server.import_2gis",
+    "check": "tsc -b",
+    "check:gemini": "python -m server.check_gemini"
+=======
     "test": "node --test server/app.test.mjs server/ai.test.mjs",
     "start": "node --env-file-if-exists=.env server/index.mjs --demo",
     "start:clean": "node --env-file-if-exists=.env server/index.mjs",
@@ -15,6 +25,7 @@
     "check": "tsc -b",
     "check:gemini": "node --env-file-if-exists=.env scripts/check-gemini.mjs",
     "test:proxy": "node --test server/proxy.test.mjs"
+>>>>>>> origin/main
   },
   "dependencies": {
     "@hookform/resolvers": "^5.9.2",

@@ -10,3 +10,11 @@ data/
 .env.*
 !.env.example
 *.sqlite*
+<<<<<<< HEAD
+
+# Python backend
+__pycache__/
+.pytest_cache/
+*.pyc
+=======
+>>>>>>> origin/main
